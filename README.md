@@ -69,7 +69,7 @@ Rumus perhitungan telah diverifikasi menggunakan data **Income Details** dari Sh
 
 ## 📱 Project Status
 
-**Current Version:** `v1.1`
+**Current Version:** `v1.2`
 
 Market Calculator masih dalam tahap pengembangan dan belum tersedia di Google Play Store.
 
