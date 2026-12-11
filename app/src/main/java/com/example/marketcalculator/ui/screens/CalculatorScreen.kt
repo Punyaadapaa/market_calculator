@@ -960,6 +960,13 @@ private fun HasilUtama(state: CalculatorUiState) {
                 nilaiColor = MaterialTheme.colorScheme.primary,
                 container = MaterialTheme.colorScheme.primaryContainer
             )
+            val rugi = hasil.penghasilanBersih < 0
+            InfoRow(
+                label = "Penghasilan bersih",
+                nilai = formatRupiah(hasil.penghasilanBersih),
+                warnaNilai = if (rugi) MaterialTheme.colorScheme.error
+                else MaterialTheme.colorScheme.secondary
+            )
             InfoRow(
                 label = "Harga yang dibayar pembeli",
                 nilai = formatRupiah(state.targetHarga.toLongOrNull() ?: 0L)
