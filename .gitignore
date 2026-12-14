@@ -28,3 +28,6 @@ local.properties
 PRODUCT.md
 DESIGN.md
 PRD.md
+
+# Rilis: kunci signing lokal, jangan pernah di-commit
+keystore.properties

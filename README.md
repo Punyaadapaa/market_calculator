@@ -67,11 +67,17 @@ gradlew.bat assembleDebug
 
 Rumus perhitungan telah diverifikasi menggunakan data **Income Details** dari Shopee dengan selisih hasil Rp0 pada pengujian yang dilakukan.
 
-## 📱 Project Status
+## 📥 Download
 
 **Current Version:** `v1.2`
 
-Market Calculator masih dalam tahap pengembangan dan belum tersedia di Google Play Store.
+APK resmi bisa diunduh gratis di [GitHub Releases](https://github.com/Punyaadapaa/market_calculator/releases/latest):
+
+1. Unduh `market-calculator-v1.2.apk`
+2. Izinkan "Install unknown apps" untuk browser / file manager yang dipakai
+3. Install — tanpa akun, tanpa internet
+
+Aplikasi belum dirilis ke Google Play.
 
 ## 👨‍💻 Developer
 
